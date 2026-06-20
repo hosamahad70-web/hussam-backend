@@ -1,0 +1,21 @@
+[
+  {
+    "name_ar": "اليمن",
+    "governorates": [
+      {
+        "name_ar": "تعز",
+        "districts": [
+          { "name_ar": "صالة" },
+          { "name_ar": "المظفر" }
+        ]
+      },
+      {
+        "name_ar": "صنعاء",
+        "districts": [
+          { "name_ar": "الوحدة" },
+          { "name_ar": "السبعين" }
+        ]
+      }
+    ]
+  }
+]
